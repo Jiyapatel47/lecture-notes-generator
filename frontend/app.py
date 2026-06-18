@@ -40,7 +40,7 @@ st.sidebar.markdown("## 📚 Lecture History")
 try:
 
     history_response = requests.get(
-        "http://127.0.0.1:8000/history"
+        "https://lecture-notes-generator-bi5x.onrender.com/history"
     )
 
     if history_response.status_code == 200:
@@ -90,7 +90,7 @@ will appear here automatically.
                 ):
 
                     lecture_response = requests.get(
-                        f"http://127.0.0.1:8000/history/{lecture_id}"
+                        f"https://lecture-notes-generator-bi5x.onrender.com/history/{lecture_id}"
                     )
 
                     if lecture_response.status_code == 200:
@@ -175,7 +175,7 @@ if uploaded_file:
         }
 
         upload_response = requests.post(
-            "http://127.0.0.1:8000/upload",
+            "https://lecture-notes-generator-bi5x.onrender.com/upload",
             files=files
         )
 
@@ -186,11 +186,11 @@ if uploaded_file:
             ):
 
                 pdf_response = requests.post(
-                    "http://127.0.0.1:8000/generate-pdf"
+                    "https://lecture-notes-generator-bi5x.onrender.com/generate-pdf"
                 )
 
                 flashcard_response = requests.post(
-                    "http://127.0.0.1:8000/generate-flashcards"
+                    "https://lecture-notes-generator-bi5x.onrender.com/generate-flashcards"
                 )
 
             if pdf_response.status_code == 200:
@@ -352,7 +352,7 @@ if st.session_state.generated:
             ):
 
                 response = requests.post(
-                    "http://127.0.0.1:8000/ask",
+                    "https://lecture-notes-generator-bi5x.onrender.com/ask",
                     json={
                         "question": question
                     }
