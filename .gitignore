@@ -1,0 +1,28 @@
+# Virtual Environment
+venv311/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# Uploads
+uploads/
+
+# Generated PDFs
+generated_pdfs/
+
+# Vector Database
+vectorstore/
+
+# SQLite Temp Files
+*.db-journal
+
+# VS Code
+.vscode/
+
+# Streamlit Cache
+.streamlit/
